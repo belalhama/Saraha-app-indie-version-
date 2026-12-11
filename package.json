@@ -1,0 +1,30 @@
+{
+  "name": "sara7a_app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Src/index.js",
+  "scripts": {
+    "start": "node Src/index.js",
+    "dev": "nodemon Src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.7.5",
+    "google-auth-library": "^11.4.0",
+    "helmet": "^8.3.1",
+    "joi": "^18.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.9.3",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.5",
+    "redis": "^6.4.0"
+  }
+}
